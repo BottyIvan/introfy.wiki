@@ -3,7 +3,7 @@
 
 ---
 
-## 📚 Wiki Index
+## Wiki Index
 
 - [What is Introfy?](#what-is-introfy)
 - [Installation](#installation)
